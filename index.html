@@ -1154,10 +1154,10 @@
   function lastChanceBanner() {
     return lastChanceUpcoming ? `
     <section class="last-chance" aria-label="Last chance info session">
-      <span class="lc-tag">Last chance</span>
+      <span class="lc-tag">${LAST_CHANCE.date === TODAY_NY ? 'Tonight: last chance' : 'Last chance'}</span>
       <h2>Final info session for Behavioral Health and Med-Surg</h2>
-      <p class="lc-when">${LAST_CHANCE.long} &middot; Virtual (Webex)</p>
-      <p class="lc-note">You must attend a live info session to get the application. Register first; the form checks eligibility and emails you the join link. Entry closes ${entryCloses(LAST_CHANCE)}.</p>
+      <p class="lc-when">${LAST_CHANCE.date === TODAY_NY ? 'TONIGHT, ' : ''}${LAST_CHANCE.long} &middot; Virtual (Webex)</p>
+      <p class="lc-note">This is the last session of this cycle, and you must attend a live info session to get the application. Fill out the short form first: it checks eligibility and gives you the Webex registration link on its last page. Entry closes ${entryCloses(LAST_CHANCE)}, and late joiners cannot receive the application. Applications close December 31.</p>
       <a class="lc-btn" href="${LAST_CHANCE.url}">Register here &rarr;</a>
     </section>` : '';
   }
@@ -1314,7 +1314,7 @@
     ["What if I don't finish?", "If you do not finish nursing school, you still owe the service obligation in your current title. Failed courses can be retaken at your own expense if the school allows."],
     ["What do I owe after I'm licensed?", "You commit to 3 years as an RN at NYC H+H in your track. If you leave early, repayment tiers apply - full, two-thirds, or one-third, depending on time served."],
     ["How do I get the application?", "The application is not public - you get it only by attending a live info session, in person at your facility or virtual on Webex. After each session we pull attendance and email the application to everyone who attended, usually within a few days."],
-    ["What if I join a virtual session late?", "Please join on time: entry to virtual sessions closes 5 minutes after the start time (for example, by 2:05 PM for a 2:00 PM session), and late joiners cannot receive the application. The November 17 and 18 sessions are the final sessions of this cycle."],
+    ["What if I join a virtual session late?", "Please join on time: entry to virtual sessions closes 5 minutes after the start time (for example, by 2:05 PM for a 2:00 PM session), and late joiners cannot receive the application. The final session of this cycle is Monday, December 7 at 8:30 PM (entry closes 8:35 PM)."],
     ["What if I missed the earlier sessions?", "The last chance is the final session for both programs on Monday, December 7 at 8:30 PM (Webex). Register with the form at the top of this page; applications close December 31, 2026 regardless."],
     ["Where do I send my transcripts?", "Nowhere by email - don't send documents to Jamal or anyone else directly. Order official transcripts to your own email as PDFs, merge them into one PDF (free tool: <a href='https://www.adobe.com/acrobat/online/merge-pdf.html' target='_blank' rel='noopener'>Adobe Merge PDF</a>), and upload that PDF inside the application itself."],
     ["How do I get my transcripts and put them into one PDF?", "The application asks you to upload transcripts from every college you have attended, combined into one PDF. Start gathering them now, since some schools take a few days.<ul><li>CUNY schools: order your official transcript through CUNYfirst and have it sent to your own email as a PDF. If you need help, contact the registrar's office at your college.</li><li>Colleges outside CUNY: go to that college's registrar website and order your official transcript, sent to your own email as a PDF. Many schools let you order online.</li></ul>To combine several files into one PDF:<ul><li>On a computer: use <a href='https://www.adobe.com/acrobat/online/merge-pdf.html' target='_blank' rel='noopener'>Adobe's free Merge PDF tool</a> (free, no account needed), or search &quot;merge PDF&quot; online.</li><li>On an iPhone: open the Files app, select all of the files, tap the three-dot menu, and choose Create PDF.</li><li>On Android: use the Google Drive app's Scan feature, or a merge PDF tool.</li><li>Paper copy only? Scan it with your phone (Notes on iPhone, Google Drive on Android) instead of taking a photo.</li></ul>Make sure every page is clear and readable before you upload."],
