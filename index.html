@@ -237,44 +237,18 @@
   }
   .action-btn .btn-cta:hover { background: var(--blue-tint-2); }
 
-  /* Last-chance banner at the top of the page */
-  .last-chance {
+  /* Notice: no more info sessions this cycle */
+  .no-sessions-notice {
     background: var(--navy);
     color: var(--white);
-    border-radius: 14px;
-    padding: 18px 20px 20px;
+    border-radius: 12px;
+    padding: 18px 20px;
     margin: 0 0 18px;
+    font-size: 16px;
+    line-height: 1.55;
   }
-  .last-chance .lc-tag {
-    display: inline-block;
-    background: #F2C14E;
-    color: #1a1a1a;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding: 4px 10px;
-    border-radius: 999px;
-    margin-bottom: 10px;
-  }
-  .last-chance h2 { margin: 0 0 6px; font-size: clamp(20px, 5vw, 24px); font-weight: 800; color: var(--white); line-height: 1.25; }
-  .last-chance .lc-when { margin: 0 0 4px; font-size: 17px; font-weight: 700; color: var(--white); }
-  .last-chance .lc-note { margin: 0 0 14px; font-size: 14px; line-height: 1.55; color: var(--blue-tint-2); }
-  .last-chance .lc-btn {
-    display: block;
-    text-align: center;
-    background: #F2C14E;
-    color: #1a1a1a;
-    font-size: 19px;
-    font-weight: 800;
-    text-decoration: none;
-    padding: 15px 18px;
-    border-radius: 10px;
-    min-height: 52px;
-    transition: background 0.15s ease, transform 0.05s ease;
-  }
-  .last-chance .lc-btn:hover { background: #E8B235; }
-  .last-chance .lc-btn:active { transform: scale(0.99); }
+  .no-sessions-notice strong { display: block; font-size: 19px; margin-bottom: 4px; }
+  .no-sessions-notice .nsn-sub { display: block; margin-top: 8px; font-size: 14px; color: var(--blue-tint-2); }
 
   /* Scheduled in-person sessions mini-list */
   .scheduled-sessions {
@@ -293,32 +267,6 @@
   }
   .scheduled-sessions ul { margin: 0; padding-left: 18px; }
   .scheduled-sessions li { margin-bottom: 4px; color: var(--text); }
-
-  /* Sticky register pill */
-  .sticky-pill {
-    position: fixed;
-    bottom: 16px;
-    left: 50%;
-    transform: translate(-50%, 120px);
-    background: var(--orange);
-    color: var(--navy-dark);
-    font-weight: 700;
-    font-size: 15px;
-    padding: 13px 26px;
-    border-radius: 999px;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.22);
-    text-decoration: none;
-    z-index: 500;
-    opacity: 0;
-    transition: transform 0.25s ease, opacity 0.25s ease;
-    pointer-events: none;
-    white-space: nowrap;
-  }
-  .sticky-pill.visible {
-    transform: translate(-50%, 0);
-    opacity: 1;
-    pointer-events: auto;
-  }
 
   /* Sections */
   .section {
@@ -726,32 +674,20 @@
 </header>
 
 <main id="main">
-  <div id="last-chance"></div>
+  <div class="no-sessions-notice" id="no-sessions-notice" role="note">
+    <strong>Info sessions for this cycle have ended.</strong> Please read the below to learn more. We're expecting to open up the programs again in the next application cycle in September 2027.
+    <span class="nsn-sub">If you attended a session, you can still apply by December 31, 2026.</span>
+  </div>
   <div id="cl-explainer"></div>
   <p class="eligibility">
     For full-time PCAs, PCTs, BHAs, and PSHTs with <strong>1+ year of service</strong>, from <strong>any unit or department</strong>. You do not need to work in behavioral health or med-surg now.
-    Attending a live info session is required to receive the application.
+    The application went only to people who attended a live info session, and info sessions for this cycle have ended.
     Applications close <strong>December 31, 2026</strong>.
   </p>
 
   <div class="callout-green" id="fast-track">
     <h3>Already in a CUNY AAS nursing program? Email Jamal right away.</h3>
-    <p>If you are currently enrolled in a CUNY Associate Degree (AAS) nursing program, you do not need to wait for an info session. Email <a href="mailto:khanj6@nychhc.org?subject=Fast%20track%20-%20CUNY%20AAS%20nursing%20student">khanj6@nychhc.org</a> with your school and expected graduation date so we can fast-track your application. Once you are accepted and cleared by HR, the program starts paying your CUNY tuition. You still need to be a full-time PCA, PCT, BHA, or PSHT now, with 1+ year of service at NYC H+H.</p>
-  </div>
-
-  <h2 id="buttons-heading" style="font-size: clamp(19px, 4.6vw, 22px); font-weight: 700; color: var(--navy); margin: 18px 0 10px;">Register for an info session</h2>
-  <div class="buttons" id="buttons"></div>
-
-  <div class="scheduled-sessions" id="webex-tips" style="margin: 10px 0 14px;">
-    <h3>How to join the Webex session</h3>
-    <ul>
-      <li>Register with an email you check (a personal email works best). Your join link comes in the Webex confirmation email, so check your spam or junk folder too.</li>
-      <li>Can't find it? Register again and double-check your email address. The confirmation arrives within a few minutes.</li>
-      <li>Join a few minutes early, from a computer or the free Webex app on your phone.</li>
-      <li>Please join on time: entry to virtual sessions closes 5 minutes after the start time, and late joiners cannot receive the application.</li>
-      <li>Join through the link with your name and email, not by dialing in, so your attendance is recorded and you get the application.</li>
-      <li>Jamal is presenting during the session and can't answer calls or emails once it starts.</li>
-    </ul>
+    <p>If you are currently enrolled in a CUNY Associate Degree (AAS) nursing program, you do not need to have attended an info session. Email <a href="mailto:khanj6@nychhc.org?subject=Fast%20track%20-%20CUNY%20AAS%20nursing%20student">khanj6@nychhc.org</a> with your school and expected graduation date so we can fast-track your application. Once you are accepted and cleared by HR, the program starts paying your CUNY tuition. You still need to be a full-time PCA, PCT, BHA, or PSHT now, with 1+ year of service at NYC H+H.</p>
   </div>
 
   <div class="share-block" id="share-block">
@@ -768,8 +704,6 @@
       </div>
     </div>
   </div>
-
-  <div id="scheduled-sessions"></div>
 
   <details class="section" id="what-it-is" open>
     <summary>What it is <span class="chevron">&#9656;</span></summary>
@@ -854,17 +788,12 @@
   <details class="section" id="how-to-apply" open>
     <summary>How to apply <span class="chevron">&#9656;</span></summary>
     <div class="section-body">
-      <p>The application is not public. You get it only by attending a live info session (in person at your facility, or virtual on Webex). After each session we pull attendance and email the application to everyone who attended.</p>
+      <p>The application is not public. It went only to people who attended a live info session (in person at a facility, or virtual on Webex). Info sessions for this cycle have ended. After each session we pulled attendance and emailed the application to everyone who attended.</p>
       <ol>
-        <li>Register for an info session (buttons above).</li>
-        <li>Attend the live session (virtual = 90 min on Webex incl. Q&amp;A; in-person = 45 min).</li>
+        <li>Attend a live session (virtual = 90 min on Webex incl. Q&amp;A; in-person = 45 min).</li>
         <li>Receive the application by email within a few days.</li>
         <li>Submit by December 31, 2026 with transcripts and letter of recommendation uploaded inside it.</li>
       </ol>
-      <p>Please join on time: entry to virtual sessions closes 5 minutes after the start time, and late joiners cannot receive the application.</p>
-      <p><strong>Virtual sessions:</strong></p>
-      <ul id="virtual-sessions-list" style="margin: 8px 0 12px; padding-left: 20px; line-height: 1.9;"></ul>
-      <p>The Monday, December 7 session at 8:30 PM is the final session for both programs this cycle.</p>
     </div>
   </details>
 
@@ -915,14 +844,13 @@
   <details class="section" id="do-now" open>
     <summary>Do now <span class="chevron">&#9656;</span></summary>
     <div class="section-body">
-      <p>Before the session:</p>
+      <p>Before you apply:</p>
       <ol>
         <li>Order official transcripts from every college attended, sent to your email, as PDFs (photos/screenshots rejected).</li>
         <li>Merge all transcripts into one PDF.</li>
         <li>Count your prerequisites, grades, and science-course ages.</li>
         <li>Talk to your supervisor now - letter of recommendation (give weeks, not days) and schedule changes as soon as Fall 2027.</li>
         <li>Not in school? Register for a prerequisite this semester.</li>
-        <li>Register with the email you actually check - the application goes to that exact address.</li>
       </ol>
       <div class="callout-red">
         <h3>What not to do</h3>
@@ -945,8 +873,6 @@
 
 </main>
 
-<a href="#buttons" class="sticky-pill" id="sticky-pill">Register &rarr;</a>
-
 <footer>
   <p class="contact">
     Questions? Email <strong>Jamal Khan</strong>, Director, Behavioral Health Workforce Programs, at <a href="mailto:khanj6@nychhc.org">khanj6@nychhc.org</a>.
@@ -954,29 +880,17 @@
   <p class="disclaimer">
     Not an NYC H+H employee? This program is for current NYC Health + Hospitals staff.
   </p>
-  <p class="updated">Last updated: September 2026</p>
+  <p class="updated">Last updated: December 2026</p>
 </footer>
 
 <script>
   // ================= Config =================
-  const IN_PERSON_URL = "https://nychealthandhospitals.surveymonkey.com/r/ZVZZ6JK";
-  const PREFILL_PARAM = ""; // SurveyMonkey has no prefill support - the form has its own
-                            // facility dropdown, so this stays empty. e.g. "facility" for a
-                            // provider that does support prefill via query param.
-
   const PAGE_URL = "https://tinyurl.com/hhcareerladder"; // short link (301 -> the hub); single source of truth for
                                                                  // the share link/copy button;
                                                                  // the QR image is a separate
                                                                  // build-time asset (see README)
                                                                  // and must be regenerated to
                                                                  // match if this ever changes.
-
-  const BH_WEBEX_URL = "https://hhc.webex.com/webappng/sites/hhc/webinar/webinarSeries/register/7854dd4dedce47ea9002685d17f11119";
-  const MEDSURG_WEBEX_URL = "https://hhc.webex.com/webappng/sites/hhc/webinar/webinarSeries/register/0f23be5c70e54b798955216295ed7de4";
-
-  // Final "last chance" session for BOTH programs (Webex). Registration goes through this form,
-  // which checks eligibility and sends the join link. Drops off automatically after `date`.
-  const LAST_CHANCE = { date: "2026-12-07", long: "Mon Dec 7, 8:30 PM", url: "https://nychealthandhospitals.surveymonkey.com/r/B9VTPX6" };
 
   const FACILITY_MAP = {
     bellevue: "Bellevue",
@@ -1030,11 +944,6 @@
     return url + separator + key + '=' + encodeURIComponent(value);
   }
 
-  function buildInPersonUrl(facilityDisplayName) {
-    if (!facilityDisplayName || !PREFILL_PARAM) return IN_PERSON_URL;
-    return appendParam(IN_PERSON_URL, PREFILL_PARAM, facilityDisplayName);
-  }
-
   function escapeHtml(str) {
     const div = document.createElement('div');
     div.textContent = str;
@@ -1042,133 +951,6 @@
   }
 
   const facilityInfo = getFacilityInfo();
-
-  // Renders button 1: a scheduled session, a navy "register your interest" card, or the generic fallback.
-  function renderInPersonSlot() {
-    const formReady = !/PLACEHOLDER/.test(IN_PERSON_URL);
-
-    // In-person season is over: no "register interest" card any more (Jamal 11/23/2026).
-    if (!facilityInfo) {
-      const anyScheduled = Object.values(SESSIONS).some(isUpcoming);
-      if (formReady && anyScheduled) {
-        return `
-          <a class="action-btn" href="${IN_PERSON_URL}">
-            <span class="btn-title">In-person info session at your hospital</span>
-            <span class="btn-sub">Choose your hospital's session on the registration form</span>
-          </a>
-        `;
-      }
-      return '';
-    }
-
-    const name = facilityInfo.name;
-    const session = SESSIONS[facilityInfo.slug];
-
-    if (isPast(session)) {
-      return `
-        <div class="action-btn">
-          <span class="btn-title">In-person info session at ${escapeHtml(name)}</span>
-          <span class="btn-sub">The in-person session at ${escapeHtml(name)} took place on ${new Date(session.date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })}. You can still attend the final virtual session: register above. Questions? Email Jamal at khanj6@nychhc.org.</span>
-        </div>
-      `;
-    }
-
-    if (session) {
-      const url = buildInPersonUrl(name);
-      const subLine = [session.when, session.where].filter(Boolean).map(escapeHtml).join(' &middot; ');
-      const extraLine = session.extra
-        ? `<span class="btn-sub">${escapeHtml(session.extra)}</span>`
-        : '';
-      return `
-        <a class="action-btn" href="${url}">
-          <span class="btn-title">In-person info session at ${escapeHtml(name)}</span>
-          <span class="btn-sub">${subLine}</span>
-          ${extraLine}
-        </a>
-      `;
-    }
-
-    return '';
-  }
-
-  function renderScheduledSessionsList() {
-    const scheduled = Object.keys(SESSIONS)
-      .filter(slug => isUpcoming(SESSIONS[slug]))
-      .sort((a, b) => SESSIONS[a].date.localeCompare(SESSIONS[b].date))
-      .map(slug => ({ name: FACILITY_MAP[slug], session: SESSIONS[slug] }));
-
-    if (scheduled.length === 0) return '';
-
-    const items = scheduled.map(({ name, session }) => {
-      const parts = [name, session.when, session.where].filter(Boolean).map(escapeHtml);
-      return `<li>${parts.join(' - ')}</li>`;
-    }).join('');
-
-    return `
-      <div class="scheduled-sessions">
-        <h3>Scheduled in-person sessions</h3>
-        <ul>${items}</ul>
-      </div>
-    `;
-  }
-
-  // Virtual Webex sessions; past dates drop off the button sub-lines automatically.
-  const VIRTUAL_SESSIONS = {
-    bh: [{ date: "2026-09-17", label: "Thu 9/17 6pm", long: "Thu Sep 17, 6:00 PM" }, { date: "2026-10-19", label: "Mon 10/19 12pm", long: "Mon Oct 19, 12:00 PM" }, { date: "2026-11-17", label: "Tue 11/17 2pm", long: "Tue Nov 17, 2:00 PM" }],
-    ms: [{ date: "2026-09-16", label: "Wed 9/16 1pm", long: "Wed Sep 16, 1:00 PM" }, { date: "2026-10-21", label: "Wed 10/21 6pm", long: "Wed Oct 21, 6:00 PM" }, { date: "2026-11-18", label: "Wed 11/18 7pm", long: "Wed Nov 18, 7:00 PM" }]
-  };
-  // Entry closes 5 minutes after the start time (computed from the "long" string, e.g. "Wed Nov 18, 7:00 PM" -> "7:05 PM").
-  function entryCloses(s) {
-    const m = s.long.match(/(\d+):(\d+) (AM|PM)$/);
-    if (!m) return '';
-    const total = parseInt(m[1], 10) * 60 + parseInt(m[2], 10) + 5;
-    const h = Math.floor(total / 60), min = total % 60;
-    return `${h}:${String(min).padStart(2, '0')} ${m[3]}`;
-  }
-  function upcomingVirtual(track) { return VIRTUAL_SESSIONS[track].filter(s => s.date >= TODAY_NY); }
-  // "How to apply" list, rendered from the same dated data so past dates drop off automatically.
-  document.getElementById('virtual-sessions-list').innerHTML = [['bh', 'Behavioral Health'], ['ms', 'Med-Surg']].map(([k, name]) => {
-    const up = upcomingVirtual(k).map(s => `${s.long} (entry closes ${entryCloses(s)})`);
-    return `<li><strong>${name}:</strong> ${up.length ? up.join(' &middot; ') : 'no more track-specific sessions this cycle'}</li>`;
-  }).join('') + (LAST_CHANCE.date >= TODAY_NY ? `<li><strong>Both programs (last chance):</strong> ${LAST_CHANCE.long} (entry closes ${entryCloses(LAST_CHANCE)}). <a href="${LAST_CHANCE.url}">Register here</a>.</li>` : '');
-  function virtualSubLine(track) {
-    const list = upcomingVirtual(track);
-    const upcoming = list.map(s => s.label);
-    return upcoming.length ? upcoming.join(' &middot; ') + ' &middot; Entry closes 5 minutes after start (' + list.map(s => entryCloses(s)).join(' / ') + ')' : 'No more virtual sessions this cycle';
-  }
-
-  const lastChanceUpcoming = LAST_CHANCE.date >= TODAY_NY;
-  function lastChanceBanner() {
-    return lastChanceUpcoming ? `
-    <section class="last-chance" aria-label="Last chance info session">
-      <span class="lc-tag">${LAST_CHANCE.date === TODAY_NY ? 'Tonight: last chance' : 'Last chance'}</span>
-      <h2>Final info session for Behavioral Health and Med-Surg</h2>
-      <p class="lc-when">${LAST_CHANCE.date === TODAY_NY ? 'TONIGHT, ' : ''}${LAST_CHANCE.long} &middot; Virtual (Webex)</p>
-      <p class="lc-note">This is the last session of this cycle, and you must attend a live info session to get the application. Fill out the short form first: it checks eligibility and gives you the Webex registration link on its last page. Entry closes ${entryCloses(LAST_CHANCE)}, and late joiners cannot receive the application. Applications close December 31.</p>
-      <a class="lc-btn" href="${LAST_CHANCE.url}">Register here &rarr;</a>
-    </section>` : '';
-  }
-  document.getElementById('last-chance').innerHTML = lastChanceBanner();
-  const bhVirtualHtml = upcomingVirtual('bh').length ? `
-    <a class="action-btn secondary" href="${BH_WEBEX_URL}">
-      <span class="btn-title">Register for a Behavioral Health info session (virtual)</span>
-      <span class="btn-sub">${virtualSubLine('bh')}</span>
-    </a>` : '';
-  const msVirtualHtml = upcomingVirtual('ms').length ? `
-    <a class="action-btn secondary" href="${MEDSURG_WEBEX_URL}">
-      <span class="btn-title">Register for a Med-Surg info session (virtual)</span>
-      <span class="btn-sub">${virtualSubLine('ms')}</span>
-    </a>` : '';
-  const otherButtons = `
-    ${renderInPersonSlot()}
-    ${bhVirtualHtml}
-    ${msVirtualHtml}
-  `.trim();
-  const buttonsHtml = otherButtons || (lastChanceUpcoming ? '' : `<div class="action-btn"><span class="btn-title">Info sessions for this cycle are over</span><span class="btn-sub">Applications close December 31, 2026. Questions? Email Jamal at khanj6@nychhc.org.</span></div>`);
-  document.getElementById('buttons').innerHTML = buttonsHtml;
-  if (!buttonsHtml) { document.getElementById('buttons-heading').hidden = true; document.getElementById('buttons').hidden = true; }
-  if (lastChanceUpcoming) { const pill = document.getElementById('sticky-pill'); if (pill) pill.href = '#last-chance'; }
-  document.getElementById('scheduled-sessions').innerHTML = renderScheduledSessionsList();
 
   // ================= Share this page =================
   const shareLink = document.getElementById('share-link');
@@ -1208,18 +990,6 @@
       fallbackCopy();
     }
   });
-
-  // Buttons used inside quiz results (same slot logic, compact)
-  function registerButtonsHtml() {
-    return `
-      ${lastChanceBanner()}
-      <div class="buttons">
-        ${renderInPersonSlot()}
-        ${bhVirtualHtml}
-        ${msVirtualHtml}
-      </div>
-    `;
-  }
 
   // ================= Schools =================
   const SCHOOLS = [
@@ -1300,9 +1070,8 @@
     ["Can I take classes online?", "No. Plan on all of your classes being in person, not just labs."],
     ["What if I don't finish?", "If you do not finish nursing school, you still owe the service obligation in your current title. Failed courses can be retaken at your own expense if the school allows."],
     ["What do I owe after I'm licensed?", "You commit to 3 years as an RN at NYC H+H in your track. If you leave early, repayment tiers apply - full, two-thirds, or one-third, depending on time served."],
-    ["How do I get the application?", "The application is not public - you get it only by attending a live info session, in person at your facility or virtual on Webex. After each session we pull attendance and email the application to everyone who attended, usually within a few days."],
-    ["What if I join a virtual session late?", "Please join on time: entry to virtual sessions closes 5 minutes after the start time (for example, by 2:05 PM for a 2:00 PM session), and late joiners cannot receive the application. The final session of this cycle is Monday, December 7 at 8:30 PM (entry closes 8:35 PM)."],
-    ["What if I missed the earlier sessions?", "The last chance is the final session for both programs on Monday, December 7 at 8:30 PM (Webex). Register with the form at the top of this page; applications close December 31, 2026 regardless."],
+    ["How do I get the application?", "The application is not public - it went only to people who attended a live info session. Info sessions for this cycle have ended, and we're expecting to open up the programs again in the next application cycle in September 2027. If you attended a session, we pulled attendance and emailed you the application; if you did not receive it, email Jamal at khanj6@nychhc.org."],
+    ["What if I missed the info sessions?", "Info sessions for this cycle have ended. We're expecting to open up the programs again in the next application cycle in September 2027. Please read this page to learn more. If you attended a session, you can still apply by December 31, 2026."],
     ["Where do I send my transcripts?", "Nowhere by email - don't send documents to Jamal or anyone else directly. Order official transcripts to your own email as PDFs, merge them into one PDF (free tool: <a href='https://www.adobe.com/acrobat/online/merge-pdf.html' target='_blank' rel='noopener'>Adobe Merge PDF</a>), and upload that PDF inside the application itself."],
     ["How do I get my transcripts and put them into one PDF?", "The application asks you to upload transcripts from every college you have attended, combined into one PDF. Start gathering them now, since some schools take a few days.<ul><li>CUNY schools: order your official transcript through CUNYfirst and have it sent to your own email as a PDF. If you need help, contact the registrar's office at your college.</li><li>Colleges outside CUNY: go to that college's registrar website and order your official transcript, sent to your own email as a PDF. Many schools let you order online.</li></ul>To combine several files into one PDF:<ul><li>On a computer: use <a href='https://www.adobe.com/acrobat/online/merge-pdf.html' target='_blank' rel='noopener'>Adobe's free Merge PDF tool</a> (free, no account needed), or search &quot;merge PDF&quot; online.</li><li>On an iPhone: open the Files app, select all of the files, tap the three-dot menu, and choose Create PDF.</li><li>On Android: use the Google Drive app's Scan feature, or a merge PDF tool.</li><li>Paper copy only? Scan it with your phone (Notes on iPhone, Google Drive on Android) instead of taking a photo.</li></ul>Make sure every page is clear and readable before you upload."],
     ["Who writes my letter of recommendation, and how should I ask?", "<ul><li>The letter must come from your current NYC H+H supervisor. We do not accept letters from anyone else, including professors, and we do not accept extra letters in addition to your supervisor's.</li><li>Ask early and give your supervisor at least two weeks.</li><li>Let them know what the program is and why you are applying. It helps to share the Career Ladder hub with them.</li><li>A helpful letter says how long they have supervised you, what kind of worker you are, and why you would make a good nurse.</li><li>Save the signed letter as a PDF. You will upload it with your application.</li></ul>"]
@@ -1324,33 +1093,8 @@
   syncDetailsOpen();
   window.addEventListener('resize', syncDetailsOpen);
 
-  // ================= Sticky register pill =================
-  // Hides whenever ANY register-button group (.buttons) is in the viewport -
-  // the top #buttons group, or the register buttons inside a quiz result.
-  const stickyPill = document.getElementById('sticky-pill');
-  const visibleRegisterGroups = new Set();
-  let registerObserver = null;
-  if ('IntersectionObserver' in window) {
-    registerObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          visibleRegisterGroups.add(entry.target);
-        } else {
-          visibleRegisterGroups.delete(entry.target);
-        }
-      });
-      stickyPill.classList.toggle('visible', visibleRegisterGroups.size === 0);
-    }, { threshold: 0 });
-  }
-  function observeRegisterGroups() {
-    if (!registerObserver) return;
-    document.querySelectorAll('.buttons').forEach(el => registerObserver.observe(el));
-  }
-  observeRegisterGroups();
-
   // ================= Hamburger menu =================
   const MENU_LINKS = [
-    { href: '#buttons', label: 'Register for an info session' },
     { href: '#share-block', label: 'Flyers' },
     { href: '#what-it-is', label: 'What it is' },
     { href: '#eligibility-full', label: 'Eligibility' },
