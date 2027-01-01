@@ -45,12 +45,12 @@ By school (before nursing starts): BMCC - Eng Comp I, A&P I, Chemistry, Intro Ps
 Rules: A's and B's (admission is ranked on these grades). Shelf life: Microbiology 5 years, Anatomy & Physiology 7 years, Chemistry 10 years. Regionally accredited colleges only - online course mills, bootcamps, certificate programs do not transfer.
 
 ## How to apply
-The application is not public. You get it only by attending a live info session (in person at your facility, or virtual on Webex). After each session we pull attendance and email the application to everyone who attended.
-1. Register for an info session. 2. Attend the live session (virtual = 90 min on Webex incl. Q&A; in-person = 45 min). 3. Receive the application by email within a few days. 4. Submit by December 31, 2026 with transcripts and letter of recommendation uploaded inside it.
-Virtual sessions (upcoming) - BH: Mon Oct 19 12:00 PM · Tue Nov 17 2:00 PM. Med-Surg: Wed Oct 21 6:00 PM · Wed Nov 18 7:00 PM. November is the last session; no December session.
+OFF-SEASON VERSION since 1/1/2027: applications for this cycle are closed; next cycle expected to open September 2027. The application is not public: it goes only to people who attend a live info session.
+1. Check this page in September 2027 for info session dates. 2. Attend a live info session. 3. Receive the application by email after the session. 4. Submit by the deadline with transcripts and letter of recommendation uploaded inside it.
+The explainer video and the program flyer are off the page because both show 2026 dates; the files stay in the repo.
 
 ## Timeline
-Sept–Dec 31, 2026 attend + apply (APPLICATION DEADLINE: December 31, 2026 - late applications are not considered) · Feb 2027 selection notifications · Mar 2027 paperwork, agreements, and school selection · Jun 2027 in-person cohort kickoff · Fall 2027 remaining prerequisites · Fall 2027 apply to your CUNY nursing program for Spring 2028 admission (each school sets its own deadline) · Spring 2028 start nursing school. Application to RN license ≈ 3–4 years. Acceptance into a CUNY nursing program is not guaranteed - admission is competitive and ranked on prerequisite grades and entrance exam score; the program supports you through the process, but CUNY makes its own admission decisions.
+If you already applied this cycle: Feb 2027 selection notifications · Mar 2027 paperwork, agreements, and school selection · Jun 2027 in-person cohort kickoff · Fall 2027 remaining prerequisites · Fall 2027 apply to your CUNY nursing program for Spring 2028 admission (each school sets its own deadline) · Spring 2028 start nursing school. If you want to apply next cycle: now, take prerequisites at a CUNY college with A's and B's · Sept 2027 info sessions and applications expected to open. Application to RN license ≈ 3–4 years. Acceptance into a CUNY nursing program is not guaranteed - admission is competitive and ranked on prerequisite grades and entrance exam score; the program supports you through the process, but CUNY makes its own admission decisions.
 
 ## What you are committing to
 - Stay full time at NYC H+H throughout (no part time / per diem).
@@ -70,12 +70,12 @@ Sept–Dec 31, 2026 attend + apply (APPLICATION DEADLINE: December 31, 2026 - la
 1. Order official transcripts from EVERY college attended, sent to YOUR email, as PDFs (photos/screenshots rejected).
 2. Merge all transcripts into ONE PDF.
 3. Count your prerequisites, grades, and science-course ages.
-4. Talk to your supervisor now - letter of recommendation (give weeks, not days) and schedule changes as soon as Fall 2027.
+4. Talk to your supervisor now - letter of recommendation (give weeks, not days) and any schedule changes you would need for school.
 5. Not in school? Register for a prerequisite this semester.
 6. Register with the email you actually check - the application goes to that exact address.
 
 ## What not to do
-Don't email documents (everything uploads inside the application) · No screenshots/phone photos, PDFs only · Don't order transcripts to Jamal's email · Don't skip the supervisor letter · Don't apply to both programs · Don't submit late (closes Dec 31, 2026).
+Don't email documents (everything uploads inside the application) · No screenshots/phone photos, PDFs only · Don't order transcripts to Jamal's email · Don't skip the supervisor letter · Don't apply to both programs · Don't submit late.
 
 ## Contact
 Questions? Email Jamal Khan, Director, Behavioral Health Workforce Programs, at khanj6@nychhc.org.
